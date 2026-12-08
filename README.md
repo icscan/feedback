@@ -23,6 +23,11 @@ Everything posted here can be read by anyone.
 - Nobody from ICScan will ask for your keys or seed phrase, or ask you to send funds anywhere. Treat any such request, in an
   issue or in a private message, as a scam.
 
+## Prefer not to post in public?
+
+For anything about your account or deposited ICP that you would rather not discuss in public, write to
+[contact@icscan.app](mailto:contact@icscan.app). The same rule applies there: never send keys, seed phrases or login tokens.
+
 ## What helps
 
 - The address of the page where you saw the problem.
@@ -55,6 +60,10 @@ Issues are read on a best-effort basis. A reply may take a while.
 - 不要粘贴登录 token、私钥、助记词或密码。
 - Canister ID、Principal 和账户地址本来就是链上公开信息，可以写。
 - ICScan 不会向你索要私钥或助记词，也不会让你把资金转到任何地方。无论是在 Issue 里还是私信里，遇到这类要求都请当作诈骗。
+
+### 不想公开讨论？
+
+涉及账号或存管 ICP、不方便公开的问题，请发邮件到 [contact@icscan.app](mailto:contact@icscan.app)。邮件里同样不要发送私钥、助记词或登录 token。
 
 ### 写清楚这些会更快
 
