@@ -1,0 +1,43 @@
+name: Bug or wrong data / 问题或数据错误
+description: A page is broken or shows incorrect data. 页面出错或数据不对。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Do not paste login tokens, private keys or seed phrases.
+
+        这里是公开页面，请不要粘贴登录 token、私钥或助记词。
+  - type: input
+    id: page_url
+    attributes:
+      label: Page address / 页面地址
+      placeholder: https://icscan.app/...
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Canister ID, account or proposal / Canister ID、账户或提案
+      description: Leave empty if the problem is not about a specific one. 与具体对象无关时可以不填。
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you saw / 实际看到的
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / 期望看到的
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device / 浏览器与设备
+      placeholder: Chrome 131, macOS
+    validations:
+      required: false

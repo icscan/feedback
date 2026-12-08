@@ -1,0 +1,22 @@
+name: Suggestion / 建议
+description: Something you would like ICScan to show or do. 希望 ICScan 展示或支持的内容。
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Do not paste login tokens, private keys or seed phrases.
+
+        这里是公开页面，请不要粘贴登录 token、私钥或助记词。
+  - type: textarea
+    id: request
+    attributes:
+      label: What you would like / 希望增加或改变什么
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: When you would use it / 用在什么场景
+    validations:
+      required: false
